@@ -1,0 +1,40 @@
+# Ignorar archivos de datos crudos y procesados
+data/
+
+# Ignorar modelos entrenados
+*.h5
+*.pkl
+*.pth
+checkpoints/
+
+# Ignorar logs
+*.log
+rnn_sentiment.log
+
+# Ignorar archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Ignorar directorio de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ignorar entorno virtual
+.venv/
+venv/
+env/
+
+# Ignorar archivos IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Ignorar reportes generados (mantener solo el template)
+evaluation_report.json
+training_report.json
+confusion_matrix.png
+mejor_modelo.h5
+modelo_final.h5
